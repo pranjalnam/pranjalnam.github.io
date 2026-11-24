@@ -3,8 +3,8 @@
   "profile_url": "https://scholar.google.com/citations?user=h1eTTwIAAAAJ&hl=en",
   "updated_at": "2026-09-19T06:22:32.966214+00:00",
   "citations": {
-    "all": 34,
-    "since_2021": 34
+    "all": 35,
+    "since_2021": 35
   },
   "h_index": {
     "all": 3,
@@ -17,7 +17,7 @@
   "cites_per_year": {
     "2024": 2,
     "2025": 2,
-    "2026": 30
+    "2026": 31
   },
   "yearly": [
     {
@@ -30,14 +30,14 @@
     },
     {
       "year": 2026,
-      "citations": 30
+      "citations": 31
     }
   ],
-  "citations_all": 34,
-  "citations_recent": 34,
+  "citations_all": 35,
+  "citations_recent": 35,
   "h_index_all": 3,
   "h_index_recent": 3,
   "i10_index_all": 0,
   "i10_index_recent": 0,
-  "last_updated": "2026-11-02"
+  "last_updated": "2026-11-24"
 }
