@@ -1,0 +1,21 @@
+# The Citations box. Copy the numbers from your Google Scholar profile:
+# https://scholar.google.com/citations?user=h1eTTwIAAAAJ
+# Then run  python scripts/build.py  and push, or commit this file on GitHub.
+
+updated = "2026-12-22"   # shown as "Last updated ..."
+since = 2021             # the year in Scholar's second column ("Since 2021")
+
+[all]                    # Scholar's "All" column
+citations = 39
+h_index = 4
+i10_index = 1
+
+[recent]                 # Scholar's "Since ..." column
+citations = 39
+h_index = 4
+i10_index = 1
+
+[per_year]               # citations per year, from Scholar's chart; drawn as a line (last 5 years)
+2024 = 2
+2025 = 2
+2026 = 35

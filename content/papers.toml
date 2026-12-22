@@ -1,0 +1,199 @@
+# Papers in the Research section.
+#
+# To add a paper, copy a [[paper]] block, paste it at the top of its group below,
+# and fill it in. Then either run  python scripts/build.py  and push, or commit
+# this file on GitHub; the page is rebuilt for you within a couple of minutes.
+#
+# Numbers ([C5], [W9], ...) and the column counts are worked out for you: the
+# newest paper of each kind gets the highest number, so keep papers newest first.
+# Text goes in "double quotes".
+#
+#   type        conference, journal, workshop or preprint (decides the column)
+#   title
+#   authors     in order, e.g. ["Pranjal Naman", "Yogesh Simmhan"]. With more than
+#               4 authors, everyone except you is shortened to initials (Y. Simmhan);
+#               a name already written as initials stays as written. "et al." can
+#               be the last entry.
+#   venue       short name and year, shown in bold, e.g. "HPDC 2026"
+#   venue_full  full venue name, shown in italics          (optional)
+#   note        plain text after the venue instead, e.g. "under review"   (optional)
+#   pages       e.g. "857-867"                             (optional)
+#   acceptance  e.g. "14%", shown in green                 (optional)
+#   award       e.g. "Best Paper Award"; the card turns gold with a star  (optional)
+#   paper, arxiv, code, slides, video
+#               links, all optional, shown in that order. Write "soon" instead of
+#               a link to show e.g. [arXiv coming soon].
+#
+# The title links to the arXiv version if there is one, otherwise to the paper.
+
+me = "Pranjal Naman"   # shown in bold on every paper and never shortened
+
+# ---------------------------------------------------------------- Conferences & journals
+
+[[paper]]
+type = "conference"
+title = "Pulsar: Exact, Low-Latency Serving for Temporal Graph Attention Networks on Event Streams"
+authors = ["Pranjal Naman", "Advaith Sanil Kumar", "Yogesh Simmhan"]
+venue = "IPDPS 2027"
+venue_full = "41st IEEE International Parallel and Distributed Processing Symposium (IPDPS)"
+acceptance = "17%"
+arxiv = "soon"
+
+[[paper]]
+type = "conference"
+title = "Atlas: Efficient Out-of-Core Inference for Billion-Scale Graph Neural Networks"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "HPDC 2026"
+venue_full = "35th ACM International Symposium on High-Performance Parallel and Distributed Computing (HPDC)"
+acceptance = "14%"
+paper = "https://dl.acm.org/doi/10.1145/3806645.3807597"
+arxiv = "https://arxiv.org/pdf/2605.09402v1"
+
+[[paper]]
+type = "journal"
+title = "OptimES: Optimizing Federated Learning Using Remote Embeddings for Graph Neural Networks"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "JPDC 2026"
+venue_full = "Journal of Parallel and Distributed Computing (JPDC)"
+paper = "https://www.sciencedirect.com/science/article/pii/S0743731526000055"
+arxiv = "https://arxiv.org/pdf/2509.22922"
+
+[[paper]]
+type = "conference"
+title = "Billion-Scale Fintech Analytics: Scalable Data Management and Anomaly Detection at NPCI"
+authors = ["B. Dasari", "T. S. Dhiraj", "G. Jambhrunkar", "T. Kailasam", "C. Vikram", "S. Singla", "Pranjal Naman", "Y. Simmhan"]
+venue = "ICDE 2026"
+venue_full = "42nd IEEE International Conference on Data Engineering (ICDE), Industry Track"
+acceptance = "11%"
+paper = "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11629377"
+
+[[paper]]
+type = "conference"
+title = "Ripple: Scalable Incremental GNN Inferencing on Large Streaming Graphs"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "ICDCS 2025"
+venue_full = "45th IEEE International Conference on Distributed Computing Systems (ICDCS)"
+pages = "857-867"
+acceptance = "19%"
+paper = "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11183805"
+arxiv = "https://arxiv.org/pdf/2505.12112"
+code = "https://github.com/dream-lab/ripple"
+
+[[paper]]
+type = "conference"
+title = "Optimizing Federated Learning Using Remote Embeddings for Graph Neural Networks"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "Euro-Par 2024"
+venue_full = "European Conference on Parallel Processing (Euro-Par)"
+pages = "470-484"
+acceptance = "24%"
+paper = "https://link.springer.com/chapter/10.1007/978-3-031-69766-1_32"
+arxiv = "https://arxiv.org/pdf/2506.12425"
+
+# ---------------------------------------------------------------- Workshops
+
+[[paper]]
+type = "workshop"
+title = "Computing Temporal Graph Centrality Measures over Billion-Scale Financial Networks"
+authors = ["H. Haritas", "Pranjal Naman", "M. Agarwal", "S. Singla", "Y. Simmhan"]
+venue = "GRADES-NDA 2026"
+venue_full = "9th Joint Workshop on Graph Data Management Experiences & Systems and Network Data Analytics (GRADES-NDA), colocated with SIGMOD/PODS"
+paper = "https://doi.org/10.1145/3810460.3812778"
+
+[[paper]]
+type = "workshop"
+title = "Scaling Real-Time Traffic Analytics on Edge-Cloud Fabrics for City-Scale Camera Networks"
+authors = ["A. Sharma", "Pranjal Naman", "R. Banerjee", "P. Pansari", "S. Gawali", "M. Arya", "S. Chandra", "A. Josephraj", "R. Ramesh", "P. Rathore", "et al."]
+venue = "CCGrid-W 2026"
+venue_full = "26th IEEE International Symposium on Cluster, Cloud, and Internet Computing Workshops (CCGridW), TCSC SCALE Challenge"
+award = "Winner, CCGrid TCSC SCALE Challenge 2026"
+paper = "https://ieeexplore.ieee.org/document/11617433"
+arxiv = "https://arxiv.org/pdf/2603.05217"
+
+[[paper]]
+type = "workshop"
+title = "A GPU Is All You Need: Rethinking Distributed and Out-of-Core GNN Training"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "HiPC-W 2025"
+venue_full = "2025 IEEE 32nd International Conference on High Performance Computing, Data and Analytics Workshop (HiPCW)"
+award = "Best Student Poster and Lightning Talk"
+paper = "https://ieeexplore.ieee.org/document/11459311"
+
+[[paper]]
+type = "workshop"
+title = "Towards Scalable Mining of Temporal Graph Motifs over Large-Scale Transaction Networks"
+authors = ["H. Haritas", "A. Rawat", "Pranjal Naman", "G. Jambhrunkar", "A. Khandelwal", "S. Singla", "Y. Simmhan"]
+venue = "HiPC-W 2025"
+venue_full = "2025 IEEE 32nd International Conference on High Performance Computing, Data and Analytics Workshop (HiPCW)"
+paper = "https://ieeexplore.ieee.org/document/11459239"
+
+[[paper]]
+type = "workshop"
+title = "Performance Trade-offs in GNN Inference: An Early Study on Hardware and Sampling Configurations"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "HiPC-W 2024"
+venue_full = "2024 IEEE 31st International Conference on High Performance Computing, Data and Analytics Workshop (HiPCW)"
+pages = "173-174"
+paper = "https://ieeexplore.ieee.org/document/10898257"
+
+[[paper]]
+type = "workshop"
+title = "Topology-Aware Aggregation for Federated Graph Learning"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "Euro-Par-W 2024"
+venue_full = "European Conference on Parallel Processing Workshops (Euro-Par Workshops)"
+pages = "417-422"
+paper = "https://dl.acm.org/doi/10.1007/978-3-031-90203-1_51"
+
+[[paper]]
+type = "workshop"
+title = "Evaluating Strategies for Federated Graph Learning"
+authors = ["Pranjal Naman", "Suved Sanjay Ghanmode", "Yogesh Simmhan"]
+venue = "HiPC-W 2023"
+venue_full = "2023 IEEE 30th International Conference on High Performance Computing, Data and Analytics Workshop (HiPCW)"
+paper = "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10504141"
+
+[[paper]]
+type = "workshop"
+title = "Performance Modelling of Graph Neural Networks"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "CCGrid-W 2023"
+venue_full = "2023 IEEE/ACM 23rd International Symposium on Cluster, Cloud and Internet Computing Workshops (CCGridW)"
+pages = "334-336"
+paper = "https://ieeexplore.ieee.org/document/10181190"
+
+[[paper]]
+type = "workshop"
+title = "To Think Like a Vertex (or Not) for Distributed Training of Graph Neural Networks"
+authors = ["Varad Kulkarni", "Akarsh Chaturvedi", "Pranjal Naman", "Yogesh Simmhan"]
+venue = "CCGrid-W 2023"
+venue_full = "2023 IEEE/ACM 23rd International Symposium on Cluster, Cloud and Internet Computing Workshops (CCGridW)"
+pages = "351-353"
+paper = "https://ieeexplore.ieee.org/document/10181148"
+
+# ---------------------------------------------------------------- Preprints
+
+[[paper]]
+type = "preprint"
+title = "TrafficFab: An Autonomic Edge-Cloud Testbed Fabric for AI-Driven Traffic Management"
+authors = ["M. Arya", "Pranjal Naman", "P. Pansari", "R. Banerjee", "D. Mehta", "M. Nepal", "A. Sharma", "Y. Simmhan"]
+venue = "arXiv 2026"
+note = "under review"
+arxiv = "https://arxiv.org/abs/2609.29223"
+
+[[paper]]
+type = "preprint"
+title = "Taurus: Accelerating Out-of-Core Graph Neural Network Inference on Billion-Scale Graphs"
+authors = ["Pranjal Naman", "Yogesh Simmhan"]
+venue = "arXiv 2026"
+note = "under review"
+arxiv = "https://arxiv.org/pdf/2607.17374"
+
+[[paper]]
+type = "preprint"
+title = "Ripple++: An Incremental Framework for Efficient GNN Inference on Evolving Graphs"
+authors = ["Pranjal Naman", "Parv Agarwal", "Hrishikesh Haritas", "Yogesh Simmhan"]
+venue = "arXiv 2026"
+note = "under review"
+arxiv = "https://arxiv.org/pdf/2601.12347"
+code = "https://github.com/dream-lab/ripple"

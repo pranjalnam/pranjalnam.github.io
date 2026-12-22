@@ -217,6 +217,8 @@ p {
 .scholar-box {
   height: 290px;
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
   overflow-y: auto;
   border: 1px solid #ddd;
   border-radius: 8px;
@@ -251,13 +253,13 @@ p {
 .scholar-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 15px;
-  margin-bottom: 10px;
+  margin-bottom: 4px;
 }
 
+/* same size as the News text beside it */
 .scholar-table td {
-  font-size: 16px;
-  padding: 2px 6px 2px 0;
+  font-size: 18px;
+  padding: 3px 6px 3px 0;
   text-align: right;
 }
 
@@ -266,35 +268,57 @@ p {
   color: #555;
 }
 
-.scholar-chart {
-  display: flex;
-  align-items: flex-end;
-  height: 70px;
-  gap: 8px;
-  border-top: 1px solid #eee;
-  padding-top: 6px;
+/* "Last updated" sits at the bottom of the box */
+.scholar-box .pub-note {
+  margin-top: auto;
 }
 
-.scholar-bar-col {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-end;
-  height: 100%;
+/* Citations per year: one line in the link blue, a faint wash under it, a dot per
+   year (ringed in the page colour), the years below and the latest count at the end */
+.cite-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2px 0 4px;
 }
 
-.scholar-bar {
-  width: 60%;
-  background: #1772d0;
-  border-radius: 2px 2px 0 0;
-  min-height: 2px;
+.cite-axis {
+  stroke: #e4e4e0;
+  stroke-width: 1;
 }
 
-.scholar-bar-col span {
-  font-size: 12px;
-  color: #5f5f5f;
-  margin-top: 4px;
+.cite-line {
+  fill: none;
+  stroke: #1772d0;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.cite-area {
+  fill: #1772d0;
+  opacity: 0.1;
+}
+
+.cite-dot {
+  fill: #1772d0;
+  stroke: var(--c-page);
+  stroke-width: 2;
+}
+
+.cite-hit {
+  fill: transparent;
+}
+
+.cite-year {
+  font-size: 13px;
+  fill: var(--c-muted);
+}
+
+.cite-value {
+  font-size: 15px;
+  font-weight: 700;
+  fill: #1b1b1b;
 }
 
 /* Added: Research split into three side-by-side scrollable columns of CV-style cards.
@@ -662,12 +686,21 @@ html[data-theme="dark"] .scholar-table td:first-child {
   color: #b3b3b3;
 }
 
-html[data-theme="dark"] .scholar-chart {
-  border-top-color: #2a2c30;
+html[data-theme="dark"] .cite-axis {
+  stroke: #34363b;
 }
 
-html[data-theme="dark"] .scholar-bar {
-  background: #6cb2ff;
+html[data-theme="dark"] .cite-line {
+  stroke: #6cb2ff;
+}
+
+html[data-theme="dark"] .cite-area,
+html[data-theme="dark"] .cite-dot {
+  fill: #6cb2ff;
+}
+
+html[data-theme="dark"] .cite-value {
+  fill: #e6e6e6;
 }
 
 html[data-theme="dark"] .pub-col-title {

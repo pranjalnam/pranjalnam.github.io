@@ -1,0 +1,101 @@
+# The lists at the bottom of the page, newest first within each list.
+# To add an entry, copy a block in the right list and edit it. The lists are
+# [[education]] (Education & Experience), [[award]], [[service]] (Academic Service)
+# and [[teaching]].
+# Then run  python scripts/build.py  and push, or commit this file on GitHub.
+#
+#   date   shown on the right, e.g. "2026" or "Jan-May 2026" (optional;
+#          a hyphen in a range becomes a proper dash)
+#   text   the entry. Text goes in "double quotes". For a link, write
+#          [the words](https://example.org)
+
+# ---------------------------------------------------------------- Education & Experience
+
+[[education]]
+date = "2022-Present"
+text = "Ph.D. Computational & Data Sciences, Indian Institute of Science"
+
+[[education]]
+date = "2016-2020"
+text = "B.E. Instrumentation & Control Engineering, Netaji Subhas Institute of Technology, University of Delhi"
+
+[[education]]
+date = "Sep 2020-Jul 2021"
+text = "Software Engineer, Soroco, Bengaluru, India"
+
+[[education]]
+date = "May-Jul 2019"
+text = "Software Engineer Intern, Nucleus Software, Noida, India"
+
+# ---------------------------------------------------------------- Awards
+
+[[award]]
+date = "2026"
+text = "YRS Rising Star, ACM IKDD CODS, Gandhinagar, India"
+
+[[award]]
+date = "2026"
+text = "Winner, CCGrid TCSC SCALE Challenge, Sydney, Australia"
+
+[[award]]
+date = "2026"
+text = "SIGMOD/PODS India Fellowship to attend SIGMOD/PODS, Bengaluru, India"
+
+[[award]]
+date = "2025"
+text = "Best Student Research Poster and Lightning Talk, HiPC, India"
+
+[[award]]
+date = "2025"
+text = "ACM India-IARCS Travel Grant to present work at ICDCS, Glasgow"
+
+[[award]]
+date = "2025"
+text = "Young Researcher, Pingala Interactions in Computing"
+
+[[award]]
+date = "2023, 2024, 2025"
+text = "HiPC Student Research Symposium Travel Grant"
+
+[[award]]
+date = "2024"
+text = "Euro-Par PhD Studentship to present work at Euro-Par, Spain"
+
+[[award]]
+date = "2016-2020"
+text = "Full Tuition Waiver for top 5% students, all 4 years, B.E. Instrumentation & Control Engg., NSIT Delhi"
+
+# ---------------------------------------------------------------- Academic Service
+
+[[service]]
+date = "2027"
+text = "Reviewer, The Web Conference (formerly WWW)"
+
+[[service]]
+text = "Reviewer, Transactions on Computers: Special Issue on Graph-Centric Computing: Algorithms, Systems, and Architectures"
+
+[[service]]
+date = "2026"
+text = "Reviewer, 14th ACM IKDD CODS"
+
+[[service]]
+date = "2026"
+text = "Lead Volunteer, ACM SIGMOD/PODS Conference, Bengaluru, India"
+
+[[service]]
+date = "2026"
+text = "Shadow Program Committee Member, ACM SIGMETRICS"
+
+[[service]]
+date = "2025"
+text = "Reviewer, Applied Data Science Track, 13th ACM IKDD CODS"
+
+[[service]]
+date = "2023"
+text = "Volunteer, IEEE/ACM 23rd CCGridW"
+
+# ---------------------------------------------------------------- Teaching
+
+[[teaching]]
+date = "Jan-May 2026"
+text = "Teaching Assistant, DS256: Scalable Systems for Data Science, Indian Institute of Science"
