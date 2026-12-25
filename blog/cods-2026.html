@@ -1,0 +1,93 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>Reflections on CODS 2026 | Pranjal Naman</title>
+
+    <meta name="author" content="Pranjal Naman">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pranjal Naman on attending ACM IKDD CODS 2026 in Gandhinagar as a CODS-YRS Rising Star.">
+
+    <link rel="shortcut icon" href="../images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="../images/favicon/apple-touch-icon.png">
+    <link rel="stylesheet" type="text/css" href="../stylesheet.css">
+
+    <!-- Reading layout for this post only; the rest comes from the site's stylesheet. -->
+    <style>
+      .post { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+      .post h1 { font-size: 36px; font-weight: normal; margin: 28px 0 4px; }
+      .post-meta { font-size: 15px; color: var(--c-muted); margin: 0 0 1.6em; }
+      .post p { margin: 0 0 1em; }
+      .post-back { font-size: 16px; }
+    </style>
+
+    <script>
+      // Light by default; dark only if this visitor switched to it before.
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (e) {}
+    </script>
+  </head>
+
+  <body>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+      <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+
+    <main class="post">
+      <a class="post-back" href="../">&larr; Pranjal Naman</a>
+
+      <h1>Reflections on CODS 2026</h1>
+      <p class="post-meta">December 2026 &middot; ACM IKDD CODS 2026, Dhirubhai Ambani University, Gandhinagar</p>
+
+      <p>
+        From 13 to 16 December, I attended <a href="https://ikdd.acm.org/cods-2026/">ACM IKDD CODS 2026</a> at Dhirubhai Ambani University, Gandhinagar, supported by a CODS 2026 student travel grant. I was there as one of this year's <a href="https://ikdd.acm.org/cods-2026/rising-star.php">CODS-YRS Rising Stars</a>.
+      </p>
+
+      <p>
+        On the opening day, I presented my talk, "Scaling Graph Learning: Systems for Massive, Distributed, and Evolving Graphs," on my work on distributed GNN training, cheaper full-graph GNN inference, and learning over evolving graphs. All five Rising Star talks were illuminating. Alongside mine, Abhinav Joshi (IIT Kanpur) spoke on reasoning in language models, Debajyoti Kar (ISI Kolkata) on efficient and fair resource allocation, Prerna Agarwal (IIT Delhi) on knowledge graph question answering with minimal supervision, and Rishubh Parihar (IISc) on precise control in generative models. I got to spend time with all of them over the four days.
+      </p>
+
+      <p>
+        The talk that stayed with me most was Manohar Swaminathan's (Microsoft Research India) keynote, <a href="https://ikdd.acm.org/cods-2026/keynotes.php">"From Papers to Impact: Reimagining Research in the Age of AI."</a> It was eye-opening. He argued that research has drifted towards getting papers accepted at ranked venues, and that the flood of AI-assisted submissions is a reality check for that model. In its place, he proposed putting the importance and impact of the work first: documenting the research journey through the artifacts it produces, and having experienced researchers review and endorse that body of work. It left me thinking about how we as researchers need to adapt to changing times and move away from the standard publishing model.
+      </p>
+
+      <p>
+        On the technical side, Sundeep Prabhakar Chepuri (IISc) gave a great <a href="https://ikdd.acm.org/cods-2026/tutorials.php">tutorial on representation learning for temporal graphs</a>, covering graph learning and temporal GNNs, including state space models for continuous-time dynamic graphs. Since much of my own work is on systems for evolving and temporal graphs, seeing the modeling side of these problems was especially useful.
+      </p>
+
+      <p>
+        Beyond the talks, I interacted with many other students and industry professionals working across data science and the core sciences, which led to conversations well outside my own area.
+      </p>
+
+      <p>
+        I am grateful to the organizers of CODS 2026, especially the General Chairs (Vineeth Balasubramanian, Prasenjit Majumder and Indrajit Bhattacharya), the YRS Chairs (Rajesh Sharma, Sravanti Addepalli and Subhajit Datta) for the Rising Star program, and the Student Travel Grants Chairs (Aveen Dayal and Yatin Nandwani), as well as the sponsors who made the travel grants possible. Thanks also to Dhirubhai Ambani University and the local organizing team for hosting us, to all the volunteers, and to my advisor, Prof. Yogesh Simmhan, and the DREAM:Lab for their support.
+      </p>
+    </main>
+
+    <script>
+      // Dark/light toggle; the choice is remembered for this visitor.
+      (function () {
+        var root = document.documentElement;
+        var btn = document.querySelector('.theme-toggle');
+        function sync() {
+          var dark = root.dataset.theme === 'dark';
+          var label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+          btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+          btn.setAttribute('aria-label', label);
+          btn.title = label;
+        }
+        btn.addEventListener('click', function () {
+          var dark = root.dataset.theme !== 'dark';
+          if (dark) { root.dataset.theme = 'dark'; } else { delete root.dataset.theme; }
+          try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch (e) {}
+          sync();
+        });
+        sync();
+      })();
+    </script>
+    <script data-goatcounter="https://pranjalnaman.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+  </body>
+</html>
